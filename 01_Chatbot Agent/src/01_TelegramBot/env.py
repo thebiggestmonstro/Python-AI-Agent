@@ -12,5 +12,6 @@ def get_env_var(key: str) -> str:
     return value
 
 TELEGRAM_BOT_TOKEN = get_env_var("TELEGRAM_BOT_TOKEN")
+GEMINI_API_KEY = get_env_var("GEMINI_API_KEY")
 
 print(TELEGRAM_BOT_TOKEN)
