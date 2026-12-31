@@ -10,6 +10,7 @@ from telegram.ext import (
 from env import TELEGRAM_BOT_TOKEN, GEMINI_API_KEY
 from crewai import Crew, Agent, Task
 from crewai.project import CrewBase, task, agent, crew
+from tools import web_search_tool, naver_search_tool, google_search_tool
 
 os.environ["GEMINI_API_KEY"] = GEMINI_API_KEY
 
@@ -25,7 +26,7 @@ class ChatBotCrew:
             어떤 질문이든 그 본질을 파악하고, 웹 검색과 같은 강력한 도구를 활용하여 사용자에게 가장 필요한 맞춤형 답변을 제공하는 것을 사명으로 삼고 있습니다.
             """,
             llm="gemini/gemini-3.5-flash-lite",
-            tools=[],
+            tools=[naver_search_tool, google_search_tool],
         )
     
     @task
