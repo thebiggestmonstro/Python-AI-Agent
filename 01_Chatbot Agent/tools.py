@@ -3,7 +3,7 @@ from crewai.tools import BaseTool
 from firecrawl import Firecrawl
 from pydantic import BaseModel, Field
 from env import (
-    FIRECRAWL_API_KEY, 
+    #FIRECRAWL_API_KEY, 
     NAVER_API_CLIENT_ID, 
     NAVER_API_SECRET_KEY, 
     GOOGLE_SEARCH_API_KEY, 
@@ -164,6 +164,7 @@ class GoogleSearchTool(BaseTool):
             return f"Error searching for query '{query}': {e}"
 
 
+'''
 def _web_search(query: str):
     firecrawl = Firecrawl(api_key=FIRECRAWL_API_KEY)
 
@@ -197,7 +198,7 @@ def _web_search(query: str):
             "results": search_results,
         }
         return search_result
-
+'''
 
 
 class WebSearchToolInput(BaseModel):
