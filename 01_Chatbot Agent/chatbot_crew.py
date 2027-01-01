@@ -3,9 +3,11 @@ from crewai import Crew, Agent, Task
 from crewai.project import CrewBase, task, agent, crew
 from tools import naver_search_tool, google_search_tool
 from env import GEMINI_API_KEY
+from db import get_conversation_context
 
 os.environ["GEMINI_API_KEY"] = GEMINI_API_KEY
 
+'''
 # 단기 기억
 history = []
 
@@ -31,6 +33,7 @@ def get_conversation_context():
         context += f"     봇: {chat["bot"]}\n\n"
 
     return context
+'''
 
 @CrewBase
 class ChatBotCrew:

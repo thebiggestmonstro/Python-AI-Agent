@@ -10,6 +10,7 @@ requires-python = ">=3.14"
 dependencies = [
     "crewai[tools]>=1.15.56",
     "dotenv>=0.9.9",
+    "firebase-admin>=7.1.0",
     "firecrawl-py>=4.63.0",
     "langchain-community>=0.4.2",
     "langchain-google-genai>=4.6.1",
